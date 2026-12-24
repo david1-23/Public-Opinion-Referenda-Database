@@ -1,0 +1,20 @@
+year,topic,category,yes_for,no_against,total_votes,yes_pct,passed,margin,notes
+1927,Fire Hall Loan By-Law,Infrastructure,,,,,True,983.0,Certificate states 'Majority 983' (full counts not printed)
+1927,Smaller Council Question,Governance,,,,,True,2961.0,"Certificate states 'Majority 2,961'"
+1927,Norton Palmer Hotel Question,Economic,,,,,False,-391.0,Certificate states 'Minority 391'
+1928,Market Loan By-Law,Infrastructure,3690.0,2647.0,6337.0,58.23,True,1043.0,
+1928,Filtration Money By-Law,Infrastructure,6639.0,3434.0,10073.0,65.91,True,3205.0,
+1928,City Manager Question,Governance,1899.0,3698.0,5597.0,33.93,False,-1799.0,
+1928,Racing Question,Social/Policy,4471.0,6384.0,10855.0,41.19,False,-1913.0,
+1929,Fire Hall Loan By-Law,Infrastructure,2768.0,2956.0,5724.0,48.36,False,-188.0,
+1929,City Hall Loan By-Law,Infrastructure,1723.0,4111.0,5834.0,29.53,False,-2388.0,
+1930,Fire Hall Loan By-Law,Infrastructure,2531.0,4168.0,6699.0,37.78,False,-1637.0,
+1930,Council Question,Governance,6849.0,4897.0,11746.0,58.31,True,1952.0,
+1931,Council Question,Governance,5456.0,5440.0,10896.0,50.07,True,16.0,Razor-thin 16-vote margin
+1931,Gas Franchise By-Law,Infrastructure,9133.0,2430.0,11563.0,78.98,True,6703.0,
+1931,A.S. Boyle Fixed Assessment,Economic,4772.0,1257.0,6029.0,79.15,True,3515.0,
+1934,Amalgamation Question,Governance,10686.0,,,,True,,"Only YES count (10,686) printed in Dec 1934 scan"
+1962,Public Water Fluoridation,Public Health,18961.0,12903.0,31864.0,59.51,True,6058.0,
+1964,AmeriCanada TeleFerry Cable-Car Franchise,Infrastructure,19994.0,6996.0,26990.0,74.08,True,12998.0,
+1976,Aldermen Elected By Ward (vs City-Wide),Governance,31716.0,22009.0,53725.0,59.03,True,9707.0,Switched Aldermen to ward-based voting
+1982,General Disarmament Mandate,Peace/Policy,34656.0,9282.0,43938.0,78.87,True,25374.0,

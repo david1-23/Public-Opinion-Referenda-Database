@@ -1,0 +1,7 @@
+category,total_items,passed_count,pass_rate_pct,mean_yes_pct
+Infrastructure,8,5,62.5,56.12
+Governance,6,5,83.3,50.34
+Economic,2,1,50.0,79.15
+Peace/Policy,1,1,100.0,78.87
+Public Health,1,1,100.0,59.51
+Social/Policy,1,0,0.0,41.19
